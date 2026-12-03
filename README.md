@@ -14,7 +14,7 @@ Unslop is not against Machines. Machines are welcome here. The quality of a Mach
 
 ## Conformance language
 
-The key words MUST, MUST NOT, SHOULD, and MAY in this document are to be interpreted as described in RFC 2119.
+The key words MUST, MUST NOT, SHOULD, and MAY in this document are to be interpreted as described in [RFC 2119](https://www.rfc-editor.org/info/rfc2119/).
 
 ## Definitions
 
@@ -94,3 +94,4 @@ Co-Authored-By: <Machine name> <machine@example.com>
 ## Adopting Unslop
 
 A project adopts Unslop by linking or copying this document into its contributing guide and stating that all Contributors operate under it.
+Unslop can be tweaked, changed, adapted to fit any project and attribution is not required.

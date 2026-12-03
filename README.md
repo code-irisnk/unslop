@@ -94,5 +94,3 @@ Co-Authored-By: <Machine name> <machine@example.com>
 ## Adopting Unslop
 
 A project adopts Unslop by linking or copying this document into its contributing guide and stating that all Contributors operate under it.
-# unslop
-# unslop

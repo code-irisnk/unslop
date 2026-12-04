@@ -2,6 +2,8 @@
 
 Unslop is a short document. Changes to it need to be small, clear, and understood by the person who sends them.
 
+Please also follow the [Code of Conduct](CODE_OF_CONDUCT.md).
+
 ## Unslop applies to Unslop
 
 Unslop has no exemptions, and that includes this repository. If you change the guidelines, follow them:
